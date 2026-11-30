@@ -141,8 +141,9 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-![Uploading Screenshot 2026-11-30 133744.png…]()
-![Uploading Screenshot 2026-11-30 133824.png…]()
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 133744" src="https://github.com/user-attachments/assets/8390a287-5064-4433-b0c8-42c0bd60a264" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 133824" src="https://github.com/user-attachments/assets/fdf96ef2-9e3e-4e15-ba6c-15e2e6fde538" />
+
 
 
 
